@@ -1,6 +1,6 @@
 # Welcome to the EasterCalculator wiki!
 ## Content
-### [Header](.\header)
+### [Header](Header)
 #### Quick start
 ## Documentation
 ### Classes
