@@ -2,8 +2,7 @@
 In Objekten der Klasse `time_public` können Zeiten gespeichert werden.
 ## Konstruktoren
 > Die Klasse enthält keine benutzerdefinierten Konstruktoren.
-#### `time_public`
-* **Parameter** `(void)
+#### `(void)`
 Dem Objekt wird die Zeit _1.1.0000, 00:00.000.000.000_ zugewiesen.
 
 ## Eigenschaften
