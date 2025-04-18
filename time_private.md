@@ -62,3 +62,10 @@ Wenn **alle** gegebenen Parameter gültig sind, werden sie verwendet und nur Fel
 Funktioniert genau wie der Konstruktor `(unsigned short pyear, unsigned char pmonth, unsigned char pday, unsigned char phour, unsigned char pmin, unsigned char psec, unsigned short pmsec, unsigned short pmysec, unsigned short pnsec)`.  
 Bei gültiger Zeitangabe wurden die Parameter als Eigenschaften übernommen.
 ---
+#### `set_nsec`, `set_mysec`, `set_msec`, `set_sec`, `set_min`, `set_hour`, `set_day`, `set_month`, `set_year`
+* **Rückgabetyp:** `int`
+* **Parameter:** `(unsigned short pnsec)`, `(unsigned short pmysec)`, `(unsigned short pmsec)`, `(unsigned char psec)`, `(unsigned char pmin)`, `(unsigned char phour)`, `(unsigned char pday)`, `(unsigned char pmonth)`, `(unsigned short pyear)`
+* **Rückgabewerte:**
+    * `0`: Gültige Angabe
+    * `1`: Ungültige Angabe
+Setzt nur das einzelne Feld des Datums, welches im Funktionsname angegeben ist, prüft aber auch, ob angegebene Daten gültig sind.
