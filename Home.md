@@ -4,5 +4,3 @@
 #### Quick start
 ## [Documentation](Documentation)
 ### Classes
-#### time_public
-#### time_private
