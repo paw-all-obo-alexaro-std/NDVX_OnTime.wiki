@@ -1,4 +1,4 @@
-# Die Klasse `time_public`
+# Die Klasse `time_public` _seit 0.0.1_
 In Objekten der Klasse `time_public` können Zeiten gespeichert werden.
 ## Konstruktoren
 > Die Klasse enthält keine benutzerdefinierten Konstruktoren.
@@ -47,7 +47,7 @@ Dem Objekt wird die Zeit _1.1.0000, 00:00.000.000.000_ zugewiesen.
 ## Methoden
 ### public:
 ---
-#### `check`
+#### `check` _seit 0.0.2_
 * **Rückgabetyp:** `int`
 * **Parameter:** `(void)`
 * **Rückgabewerte:**
