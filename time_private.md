@@ -1,4 +1,4 @@
-# Die Klasse `time_private`
+# Die Klasse `time_private` _seit 0.0.3_
 
 In Objekten der Klasse `time_private` können Zeiten gespeichert werden. Im unterschied zu `time_pulic` sind sämtliche Eigenschaften im `private`-Bereich definiert. Der Zugriff erfolgt über Methoden.
 
