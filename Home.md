@@ -3,4 +3,5 @@
 ### [Header](Header)
 #### Quick start
 ## [Documentation](Documentation)
+### Types
 ### Classes
